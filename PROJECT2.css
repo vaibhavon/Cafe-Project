@@ -1,0 +1,411 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'EB Garamond', serif;
+    background-color: #3B2A26;
+    font-weight: 600;
+    color: #C8875C;
+    overflow-x: hidden;
+}
+
+/*     Header    */
+
+#head1 {
+    width: 100%;
+    height: 3em;
+    background-color: aliceblue;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    z-index: 3;
+    /* top: 0px; */
+}
+
+#main1 {
+    width: 15%;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.submain {
+    font-family: 'Dancing Script', cursives;
+    color: #49362c;
+}
+
+a {
+    text-decoration: none;
+    color: #804A26;
+}
+
+a:hover {
+    border-bottom: 2px solid #D3A075;
+    transform: translateY(-1px);
+    color: #a05135;
+}
+
+#main2 {
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+    display: none;
+}
+
+.button1 {
+    width: 70px;
+    border: 2px solid #804a26;
+    border-radius: 50px;
+    background-color: #ECD3BF;
+    color: #804a26;
+}
+
+.button1:hover {
+    border: 0;
+    box-shadow: 0 0 10px 1px #804A26;
+}
+
+/* section-1 */
+.backmn {
+    height: 231vh;
+    background-image: url(./coffecafe.jpeg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    position: relative;
+    filter: blur(1.5px);
+    z-index: -1;
+    width: 100%;
+
+}
+
+#home1 {
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    display: grid;
+    align-items: center;
+
+}
+
+.sname {
+    margin-top: -70px;
+    width: 90%;
+    font-size: 50px;
+    font-family: sans-serif;
+    text-align: center;
+    color: #49362c;
+    letter-spacing: 2px;
+    text-shadow: 5px 3px 3px darkgrey;
+    position: absolute;
+    z-index: -1;
+}
+
+.ca {
+    color: #804A26;
+    font-family: 'Dancing Script', cursives;
+
+}
+
+.ba {
+    font-family: 'Dancing Script', cursives;
+    font-size: 100px;
+    filter: opacity(0.7);
+    position: relative;
+    top: -50px;
+    left: -150px;
+    z-index: -1;
+    animation: delite 3s ease-out infinite;
+
+}
+
+@keyframes delite {
+    0% {
+        transform: translateY(-200px);
+
+    }
+
+    25% {
+        transform: translateY(0px);
+
+    }
+
+    50% {
+        transform: translateY(-100px);
+    }
+
+    75% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(-50px);
+    }
+}
+
+
+/* SECTION-2 */
+#varieties {
+    width: 100%;
+    height: 650px;
+    display: flex;
+    background-color: #49362c;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.box-var {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.box {
+    width: 15em;
+    height: 15em;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    animation: boxer 4s ease-in-out 1;
+
+}
+
+@keyframes boxer {
+    0% {
+        transform: translateX(300px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+.box img {
+    width: 100%;
+    box-shadow: 8px 8px 16px 1px black;
+
+}
+
+.box span {
+    width: 100%;
+}
+
+.menu {
+    width: 16em;
+    height: 12em;
+    border-radius: 10px;
+}
+
+img:hover {
+    box-shadow: 0 0 0 0;
+}
+
+.coffe-name {
+    width: 12.8em;
+    height: 3em;
+    font-size: 20px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* About */
+
+#abc {
+    width: 100%;
+    height: 40vh;
+    color: #3B2A26;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+}
+
+.about-back {
+    width: 40%;
+    height: 20vh;
+    background-color: whitesmoke;
+    filter: blur(20px);
+    opacity: 0.9;
+    position: absolute;
+    z-index: -1;
+}
+
+.icom {
+    display: flex;
+    gap: 30px;
+    font-size: 18px;
+}
+
+i:hover {
+    border-bottom: 2px solid #804A26;
+    cursor: pointer;
+}
+
+.detail-text1 {
+    color: black;
+    font-size: 20px;
+    font-family: 'EB Garamond', serif;
+
+}
+
+/* fotter */
+
+#contactus {
+    width: 100%;
+    height: 30vh;
+    font-family: 'EB Garamond', serif;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    line-height: 23px;
+    letter-spacing: 1px;
+}
+
+
+.text-last:nth-child(1) {
+    width: 170px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text-last:nth-child(2) {
+    margin-top: 50px;
+    width: 250px;
+    height: 200px;
+}
+
+.villa {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.text-last:nth-child(3) {
+    width: 400px;
+    height: 200px;
+    margin-top: 30px;
+}
+
+.detail-text {
+    color: whitesmoke;
+
+}
+
+@media screen and (max-width:480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    #head1 {
+        padding-top: 10px;
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+    }
+
+    #main2 {
+        display: none;
+    }
+
+    .button1 {
+        top: 10px;
+        left: 250px;
+    }
+
+    #home1 {
+        height: 50vh;
+    }
+
+    .backmn {
+        height: 168vh;
+    }
+
+    .ba {
+        top: 0;
+        text-align: left;
+        font-size: 40px;
+    }
+
+    .sname {
+        margin: 0;
+        font-size: 40px;
+        left: 20px;
+    }
+
+    #varieties {
+        height: 80vh;
+        padding: 20px;
+        justify-content: normal;
+    }
+
+    .box-var {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+        font-size: 14px;
+    }
+
+    .box {
+        width: 100px;
+        height: 100px;
+    }
+
+    .box img {
+        width: 100%;
+    }
+
+    .box span {
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .about-back {
+        width: 70%;
+    }
+
+    #abc {
+    flex-direction: column;
+    }
+
+    #contactus {
+        padding-top: 5px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 30px;
+        letter-spacing: 1px;
+    }
+
+    .villa {
+        width: 130%;
+    }
+
+    .text-last:nth-child(1) {
+        width: 100%;
+    }
+}
